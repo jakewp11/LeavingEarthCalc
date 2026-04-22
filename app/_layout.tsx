@@ -68,7 +68,7 @@ export default function RootLayout() {
           />
           <Tabs.Screen
             name="index"
-            options={{ tabBarButton: () => null, tabBarStyle: { display: 'none' } }}
+            options={{ href: null }}
           />
         </Tabs>
       </ShipProvider>
@@ -79,9 +79,10 @@ export default function RootLayout() {
 const styles = StyleSheet.create({
   headerRow: {
     flexDirection: 'row', alignItems: 'center',
-    justifyContent: 'space-between', flex: 1, paddingRight: Spacing.lg,
+    justifyContent: 'space-between', flex: 1,
+    paddingRight: Spacing.lg, gap: Spacing.xl,
   },
-  headerTitle: { fontSize: FontSize.md, fontWeight: '700', color: Colors.textPrimary, letterSpacing: 0.3 },
+  headerTitle: { fontSize: FontSize.md, fontWeight: '700', color: Colors.textPrimary, letterSpacing: 0.3, flexShrink: 1 },
   headerStats: { flexDirection: 'row', gap: Spacing.md },
   statPill: { alignItems: 'center' },
   statVal: { fontSize: FontSize.md, fontWeight: '700', lineHeight: 16 },
