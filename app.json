@@ -8,7 +8,11 @@
     "ios": {
       "supportsTablet": true,
       "bundleIdentifier": "com.yourname.leavingearth",
-      "buildNumber": "1"
+      "buildNumber": "1",
+      "infoPlist": {
+        "NSLocalNetworkUsageDescription": "Used to connect to the Metro development server.",
+        "NSBonjourServices": ["_http._tcp", "_expo._tcp", "_react-native-packager._tcp"]
+      }
     },
     "android": {
       "package": "com.yourname.leavingearth",
