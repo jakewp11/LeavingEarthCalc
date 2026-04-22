@@ -1,0 +1,21 @@
+{
+  "expo": {
+    "name": "Leaving Earth",
+    "slug": "leaving-earth-calculator",
+    "version": "1.0.0",
+    "orientation": "portrait",
+    "userInterfaceStyle": "dark",
+    "ios": {
+      "supportsTablet": true,
+      "bundleIdentifier": "com.yourname.leavingearth",
+      "buildNumber": "1"
+    },
+    "android": {
+      "package": "com.yourname.leavingearth",
+      "versionCode": 1
+    },
+    "plugins": ["expo-router"],
+    "scheme": "leavingearth",
+    "experiments": { "typedRoutes": true }
+  }
+}
